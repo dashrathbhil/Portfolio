@@ -71,7 +71,7 @@ export function Navbar() {
         </a>
 
         <nav className="desktop-nav" aria-label="Main navigation">
-          {navLinks.slice(0, 4).map((link) => (
+          {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
@@ -105,7 +105,6 @@ export function Navbar() {
               )}
             </span>
           </button>
-          <a className="header-contact" href="#contact">Contact</a>
           <button
             type="button"
             className="menu-toggle"
