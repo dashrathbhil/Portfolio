@@ -943,7 +943,16 @@ textarea:focus-visible {
 }
 
 .contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   transition: color 160ms ease;
+}
+
+.contact-links svg {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
 }
 
 .contact-links a:hover {

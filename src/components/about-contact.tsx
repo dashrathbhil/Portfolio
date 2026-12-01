@@ -186,14 +186,28 @@ export function ContactSection() {
             dashrathbhil.in@gmail.com <span aria-hidden="true">↗</span>
           </a>
           <div className="contact-links" aria-label="Professional links">
-            <a href="https://github.com/dashrathbhil" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://linkedin.com/in/dashrathbhil" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/dashrathbhil" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49v-1.89c-2.78.62-3.37-1.2-3.37-1.2-.46-1.2-1.12-1.52-1.12-1.52-.91-.65.07-.64.07-.64 1.01.08 1.54 1.06 1.54 1.06.9 1.57 2.35 1.12 2.92.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.15-4.56-5.1 0-1.13.39-2.05 1.04-2.77-.1-.26-.45-1.31.1-2.74 0 0 .85-.28 2.75 1.06A9.3 9.3 0 0 1 12 6.88c.85 0 1.7.12 2.5.34 1.9-1.34 2.74-1.06 2.74-1.06.55 1.43.2 2.48.1 2.74.65.72 1.04 1.64 1.04 2.77 0 3.96-2.35 4.83-4.58 5.08.36.32.68.93.68 1.88v2.79c0 .27.18.6.69.49A10.25 10.25 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z" />
+              </svg>
+              GitHub
+            </a>
+            <a href="https://linkedin.com/in/dashrathbhil" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.45 3H3.55C3.25 3 3 3.25 3 3.55v16.9c0 .3.25.55.55.55h16.9c.3 0 .55-.25.55-.55V3.55c0-.3-.25-.55-.55-.55ZM8.34 18.34H5.66V9.72h2.68v8.62ZM7 8.54a1.55 1.55 0 1 1 0-3.1 1.55 1.55 0 0 1 0 3.1Zm11.34 9.8h-2.67v-4.19c0-1 0-2.3-1.4-2.3s-1.62 1.1-1.62 2.23v4.26H9.98V9.72h2.56v1.18h.04c.36-.67 1.23-1.38 2.53-1.38 2.71 0 3.21 1.78 3.21 4.1v4.72Z" />
+              </svg>
+              LinkedIn
+            </a>
             <a
               href="/Dashrath_Bhil_Backend_Software_Engineer_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               download="Dashrath_Bhil_Backend_Software_Engineer_Resume.pdf"
             >
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
+                <path d="M14 2v6h6M8 13h8M8 17h6" />
+              </svg>
               Resume
             </a>
           </div>
